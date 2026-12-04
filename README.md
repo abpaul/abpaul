@@ -1,4 +1,4 @@
-**Product Engineer & Technical Leader.**
+**Product Engineer**
 
 I design, build, and modernise production software across the entire product lifecycle, from product strategy and user workflows to software architecture and cloud infrastructure.
 
